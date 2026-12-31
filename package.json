@@ -1,0 +1,15 @@
+{
+    "name": "kwiz-project",
+    "version": "2.0.0",
+    "description": "Interactive multi-user quiz application - HCI Master Project",
+    "private": true,
+    "scripts": {
+        "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+        "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm start\"",
+        "build": "cd client && npm run build",
+        "start": "cd server && npm start"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
